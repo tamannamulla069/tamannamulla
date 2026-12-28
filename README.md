@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!-&#x20;\<div align="center">
+<\<div align="center">
 
 # 👩‍💻 Tamanna .A. Mulla
 
@@ -57,17 +57,6 @@ A machine learning classification project to predict forest cover types using en
 
 A predictive modelling project focused on estimating hospital length of stay using patient-related data.
 
----
-
- 
-
-\</div>
-
----
-
-\</div>
-
----
 
 ## 🎓 Certifications & Experience
 
