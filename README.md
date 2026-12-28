@@ -8,9 +8,6 @@
 
 *Turning biological and real-world data into meaningful insights.*
 
-\
-
-
 \</div>
 
 ---
@@ -62,27 +59,11 @@ A predictive modelling project focused on estimating hospital length of stay usi
 
 ---
 
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=tamannamulla069&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=tamannamulla069\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tamannamulla069&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tamannamulla069\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=tamannamulla069&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=tamannamulla069\&theme=tokyonight\&hide_border=true)" />
+ 
 
 \</div>
 
 ---
-
-## 📈 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tamannamulla069&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=tamannamulla069\&theme=tokyo-night\&hide_border=true)" width="100%"/>
 
 \</div>
 
