@@ -1,14 +1,11 @@
 ## Hi there 👋
 
-<\<div align="center">
 
 # 👩‍💻 Tamanna .A. Mulla
 
 ### Aspiring Data Scientist | Biotechnology Graduate | Bioinformatics Enthusiast
 
 *Turning biological and real-world data into meaningful insights.*
-
-\</div>
 
 ---
 
